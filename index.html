@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cyber Safety App</title>
+<link rel="stylesheet" href="style.css">
+<h2>Cyber Safety and Digital Fraud Awareness</h2>
+<button onclick="tab(0)">Check a message or link</button><button onclick="tab(1)">Learn</button>
+<section id="c"><div class="card"><label>Message text<textarea id="t" rows="4" placeholder="Paste the SMS, WhatsApp message or email text here"></textarea></label>
+<label>Link (optional)<input id="u" placeholder="https://example.com/login"></label>
+<button class="go" onclick="run()">Check for warning signs</button><button onclick="t.value=u.value='';r.innerHTML=''">Clear</button><div>Try a sample: <span id="s"></span></div></div><div id="r"></div></section>
+<section id="l" hidden></section>
+<script src="script.js"></script>
